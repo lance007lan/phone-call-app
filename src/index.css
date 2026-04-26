@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-phone-dark text-white font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .phone-frame {
+    @apply max-w-sm mx-auto min-h-screen bg-phone-surface flex flex-col relative overflow-hidden;
+  }
+}

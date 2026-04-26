@@ -1,0 +1,66 @@
+import type { Contact, CallRecord } from '@/types'
+
+export const mockContacts: Contact[] = [
+  { id: '1', name: 'Alice Johnson', phone: '+1 555-0101', favourite: true },
+  { id: '2', name: 'Bob Smith', phone: '+1 555-0102' },
+  { id: '3', name: 'Carol Williams', phone: '+1 555-0103', favourite: true },
+  { id: '4', name: 'David Brown', phone: '+1 555-0104' },
+  { id: '5', name: 'Emma Davis', phone: '+1 555-0105' },
+  { id: '6', name: 'Frank Miller', phone: '+1 555-0106' },
+  { id: '7', name: 'Grace Wilson', phone: '+1 555-0107', favourite: true },
+  { id: '8', name: 'Henry Moore', phone: '+1 555-0108' },
+]
+
+export const mockCallHistory: CallRecord[] = [
+  {
+    id: 'c1',
+    contactId: '1',
+    contactName: 'Alice Johnson',
+    phoneNumber: '+1 555-0101',
+    status: 'outgoing',
+    direction: 'outbound',
+    startedAt: new Date(Date.now() - 3600_000).toISOString(),
+    endedAt: new Date(Date.now() - 3540_000).toISOString(),
+    durationSeconds: 60,
+  },
+  {
+    id: 'c2',
+    contactId: '2',
+    contactName: 'Bob Smith',
+    phoneNumber: '+1 555-0102',
+    status: 'missed',
+    direction: 'inbound',
+    startedAt: new Date(Date.now() - 7200_000).toISOString(),
+  },
+  {
+    id: 'c3',
+    contactId: '3',
+    contactName: 'Carol Williams',
+    phoneNumber: '+1 555-0103',
+    status: 'incoming',
+    direction: 'inbound',
+    startedAt: new Date(Date.now() - 10800_000).toISOString(),
+    endedAt: new Date(Date.now() - 10680_000).toISOString(),
+    durationSeconds: 120,
+  },
+  {
+    id: 'c4',
+    phoneNumber: '+1 555-9999',
+    status: 'outgoing',
+    direction: 'outbound',
+    startedAt: new Date(Date.now() - 86400_000).toISOString(),
+    endedAt: new Date(Date.now() - 86370_000).toISOString(),
+    durationSeconds: 30,
+  },
+  {
+    id: 'c5',
+    contactId: '7',
+    contactName: 'Grace Wilson',
+    phoneNumber: '+1 555-0107',
+    status: 'outgoing',
+    direction: 'outbound',
+    startedAt: new Date(Date.now() - 172800_000).toISOString(),
+    endedAt: new Date(Date.now() - 172500_000).toISOString(),
+    durationSeconds: 300,
+  },
+]
