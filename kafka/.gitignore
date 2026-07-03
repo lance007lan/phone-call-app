@@ -1,0 +1,11 @@
+target/
+
+# Local credentials (never commit)
+src/main/resources/application-local.properties
+
+# Terraform
+terraform/.terraform/
+terraform/.terraform.lock.hcl
+terraform/terraform.tfvars
+terraform/*.tfstate
+terraform/*.tfstate.backup

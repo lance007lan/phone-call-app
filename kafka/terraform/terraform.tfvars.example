@@ -1,0 +1,15 @@
+# Copy this file to terraform.tfvars and fill in your values
+# NEVER commit terraform.tfvars to git
+
+confluent_cloud_api_key    = "your-cloud-api-key"
+confluent_cloud_api_secret = "your-cloud-api-secret"
+
+cluster_id            = "lkc-xxxxx"
+cluster_rest_endpoint = "https://pkc-xxxxx.ap-southeast-2.aws.confluent.cloud:443"
+cluster_api_key       = "your-cluster-api-key"
+cluster_api_secret    = "your-cluster-api-secret"
+
+schema_registry_id            = "lsrc-xxxxx"
+schema_registry_rest_endpoint = "https://psrc-xxxxx.ap-southeast-2.aws.confluent.cloud"
+schema_registry_api_key       = "your-schema-registry-api-key"
+schema_registry_api_secret    = "your-schema-registry-api-secret"
